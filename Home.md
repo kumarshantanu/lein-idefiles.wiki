@@ -19,3 +19,7 @@ Welcome to the lein-idefiles wiki!
 |                               |                            |                      |       | `Cmd+0+S`   | `Ctrl+0+S`   |
 | Backward slurp                | `(spy + ( x\| y)) blah`    |`(spy (+ x\| y)) blah`|       |`Cmd+9+Right`|`Ctrl+9+Right`|
 |                               |                            |                      |       | `Cmd+9+S`   | `Ctrl+9+S`   |
+| Forward barf                  | `(spy + ( x\| y) ) blah`   |`(spy + (x\|) y) blah`|       |`Cmd+0+Right`|`Ctrl+0+Right`|
+|                               |                            |                      |       |`Cmd+0+B`    |`Ctrl+0+B`    |
+| Backward barf                 | `(spy + (x\| y)) blah`     |`(spy + x (\|y)) blah`|       |`Cmd+9+Left` |`Ctrl+9+Left` |
+|                               |                            |                      |       |`Cmd+9+B`    |`Ctrl+9+B`    |
