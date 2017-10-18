@@ -14,4 +14,8 @@ Welcome to the lein-idefiles wiki!
 | Join                          | `"aaa bbb"\| "ccc ddd"`    | `"aaa bbb\|ccc ddd"` |       | `Alt+J`     | `Alt+J` |
 |                               | `[3 4]\| [5 6 7]`          | `[3 4 \|5 6 7]`      |       |             |         |
 | Splice                        | `[foo (ba\|r baz) quux]`   |`[foo ba\|r baz quux]`|       | `Ctrl+S`    |         |
-|                               | `[foo ba\|r baz quux]`     | `foo ba|r baz quux`  |       |             |         |
+|                               | `[foo ba\|r baz quux]`     | `foo ba\|r baz quux` |       |             |         |
+| Forward slurp                 | `(spy (+ x y) \|) blah`    |`(spy (+ x y) \|blah)`|       | `Cmd+0+Left`| `Ctrl+0+Left`|
+|                               |                            |                      |       | `Cmd+0+S`   | `Ctrl+0+S`   |
+| Backward slurp                | `(spy + ( x\| y)) blah`    |`(spy (+ x\| y)) blah`|       |`Cmd+9+Right`|`Ctrl+9+Right`|
+|                               |                            |                      |       | `Cmd+9+S`   | `Ctrl+9+S`   |
